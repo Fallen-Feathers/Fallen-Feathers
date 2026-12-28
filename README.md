@@ -9,9 +9,7 @@ $\color{#D50000}{\text{𓈒 ⑅݂⠀𑅝}}$   ⠀  ̫ ݂ ֺ  ⠀ ⠀  <img s
 ⠀
 
 $\color{#D50000}{\text{ˢ̶ʰ̶ᵉ̶}}$*ᕼᥱ𝐫* ⠀ ⠀  $\color{#FF3F3F}{\text{⠀ ⠀ ༷۪. 𝂅 ๓}}$ ⠀ ⠀ ⠀ ⠀ ⠀  ᥲzᥙrᥱ ʸ̅ᵘ̅ᵐ̅ᵉ̅  $\color{#AD0000}{\text{ ༷   ⠀  𑙕  ֹ݂۫⠀ ꒰⠀  ⠀ 𓈒   }}$ 
-<table width="100%" height="600" align="center" border="2" bordercol
 
-<td align="center" valign= "top">
 
    ᥎᥆Ꭵᑯ ᥉𝗵ᥲ𝗿𝗶ᥒᧁ⠀ ⠀  <img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif-maker-ezgif.com-crop.gif" width="31"> 
 
