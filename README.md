@@ -3,9 +3,16 @@
 
 
 
-<img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif.com-crop.gif" width="550">
+<img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif.com-crop.gif" width="650">
 
-<table width="85%" height="320" align="center" border="1" bordercol
+<table width="85%" height="530" align="center" border="1" bordercol
 <tr>
 <td align="center" valign= "top">
- ⠀ ⠀ ⠀ ⠀♱ ֹ݂۫  ֺּㅤㅤᵒʳ  $\color{#D50000}{\text{ ƒ}}$$\color{#3A1317}{\text{α}}$$\color{#371D1C}{\text{у}}$$\color{#7B493F}{\text{ne}}$
+$\color{#D50000}{\text{𓈒 ⑅݂⠀}}$   ⠀  ̫ ݂ ֺ  ⠀ ⠀  <img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif-maker-ezgif.com-crop%20(1).gif" width="41">⠀ ⠀ $\color{#D50000}{\text{ ᵒʳ}}$  $\color{#D50000}{\text{ ƒαу𝗻𝗲}}$ <img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif-maker-ezgif.com-crop.gif" width="25">⠀ ⠀ ⠀ ⠀ ⠀           ۫    ॱֺּ♡݂
+
+  ⠀⠀
+
+$\color{#D50000}{\text{ˢ̶ʰ̶ᵉ̶}}$*ᕼᥱ𝐫* ⠀ ⠀   ༷۪. 𝂅 ֹ ⠀ ⠀ ⠀ ⠀ ⠀  ᥲzᥙrᥱ ʸ̅ᵘ̅ᵐ̅ᵉ̅
+   
+   ⠀ ⠀
+   ⠀ ⠀ʸ̮ᵒ̮ᵘ̮ ⠀ ⠀aɾҽ ᥖᥡ ⠀ ⠀Ⴆᥱst ᥴrᥱᥲtᎥ᥆ᥒ. 
