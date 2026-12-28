@@ -1,6 +1,6 @@
 <div align="center">ㅤㅤㅤㅤ
 
-<img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif.com-crop.gif" width="560">
+<img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif.com-crop.gif" width="660">
 
 
 
@@ -15,7 +15,7 @@ $\color{#D50000}{\text{ˢ̶ʰ̶ᵉ̶}}$*ᕼᥱ𝐫* ⠀ ⠀  $\color{#FF3F3F}{\t
 
    ᥎᥆Ꭵᑯ ᥉𝗵ᥲ𝗿𝗶ᥒᧁ⠀ ⠀  <img src="https://file.garden/ahzk2jZb3ijoevVh/ezgif-maker-ezgif.com-crop.gif" width="31"> 
 
-$\color{#FF8585}{\text{ ⠀  ⠀  ⠀ 𝗯𝗮𝘀𝗶𝗰}}$
+$\color{#D50000}{\text{⠀ ⠀⊹ . ݁˖}}$ $\color{#FF8585}{\text{ ⠀  ⠀  ⠀ 𝗯𝗮𝘀𝗶𝗰}}$
    ᵈⁿⁱ⠀ 
 ⠀ 
 
